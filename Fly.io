@@ -1,0 +1,2 @@
+cd keycloak
+flyctl launch
